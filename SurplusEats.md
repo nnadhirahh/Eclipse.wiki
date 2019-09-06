@@ -39,7 +39,7 @@ RipeNearMe is a food sharing app that allows for the sale of fresh food at cheap
 The NSW government and EPA joined forces to initiate a program that sparks change in the homes and businesses with the slogan “Love food hate waste”. They offer some recommendations on how to reduce waste, such as doing a food review on things like how the food is stored, and if the menu promotes food waste. They also recommend donating food under the Civil Liability Amendment (Food Liability) Act 2002 or turning it into compost. (NSW Gov, 2018)
 
 ### 5.0 Plan of Work
-
+![](https://i.ibb.co/nkg3pt6/Capture3.png)
 ### 6.0 Team Member
 
 **Danial Iskandar Teo**
