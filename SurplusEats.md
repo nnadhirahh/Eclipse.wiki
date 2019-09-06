@@ -1,0 +1,33 @@
+## Concept Proposal
+
+### 1.0 Problem Space
+
+Food waste is the largest component of household waste with Australians throwing out 1 in 5 shopping bags worth of groceries every year (SIK, 2011). If food waste were a country, it’s emissions would be third in the world, behind that of the U.S. and China (National Geographic, 2015). In Australia alone, the food waste produced is a mind-boggling five million tonnes every year (Department of the Environment and Energy, 2016) and from that amount, 10 percent of it is from food that restaurants buy (Barclay, 2012). One of the reasons why restaurants contribute to that amount of food waste is mostly due to most restaurant owners treating food waste as something of a low priority and they would rather prioritize the quality of the food more (Barclay, 2012). Moreover, it is also due to the lack of understanding the restaurant owners have in regards to the food waste situation (Barclay, 2012). 
+
+There are a lot of things that could be done to reduce food waste. Some could be as simple as just having a good plan. Reducing food waste will not just help the environment generally, it also helps to save some money, energy and labour wasted to produce the food specifically. 
+
+Our team focus is to examine past solutions undertaken to reduce food waste, both at home and in a restaurant environment. Using technology, we can then help restaurants grasp the current food waste problem and the importance of managing food waste. Although it would take some time and effort to break the habit, Chris Moyer of the National Restaurant Association proved that it is possible (Barclay, 2012).  
+
+
+### 3.0 Target Audience
+As mentioned in the Design opportunity, the application is helping restaurants to reduce food waste and provide user cheap or free food. Sharing food the share in the economy is also the most human nature and social significance of link, because food easy to rot, and no one want to go far away for food, so donate food to the recipients usually live near, as long as the Internet and see what can I get near your house, again with each other about good time place, Target audience is mainly students and people who believe in food conservation. It divides the target audience into three categories: restaurateur, food distributors and food user.
+
+1.   Restaurateur. Most restaurants have their own food management systems. The restaurants estimate the number of users to purchase the food ingredients. In order to make sure the food is fresh, restaurants generally do not purchase excessive food materials. But estimates count number often differ from the real count numbers. For example, sometimes French fries and rice are not sold out in the UQ canteen. These foods will not be sold again in the next day. The behavior is food waste. But they can share the food at a low price or for free through our applications. It is similar like some meat near the shelf life will be sold at half price in the Coles and Woolworths. The applications provide a platform to release the information. The main users of restaurateur are focused on decreasing the food waste.
+ 
+2.      Food distributor. It will not include the restaurant, shop and canteen. It will focus on the individual users. It's like exchanging leftovers. Swap leftovers isn't a leftover pizza, it's more likely to be vegetables or bread you can't use. For example, a group of couples will go on a trip but the food which is not used in their refrigerator can be shared to others. Users only need to update their pictures of food and write some descriptions, and then they are waiting for people who wanted. The main users of food distributor are family or one block users.
+ 
+3.      Food consumer: The main consumers are students in the university or college. They want to enjoy cheaper food to save money. Someone does not have much money, they will also use the application to find cheaper food. It is focused on people who studied, worked or lived in the densely populated area like university or city. Nearby neighborhoods make it easy to share food
+
+### 4.0 Existing system 
+
+The ShareCity100 database is an online database which has reviewed 100 major cities around the world and rated them on their food sharing abilities. It’s aim is to encourage sustainability in an urban space. The database includes Australian cities Melbourne, Sydney, Canberra and Adelaide. At present, Melbourne has over 150 different sharing activities, of these 76 are food sharing related. The website lists all of these in a database. Lots of the activities include food banks, food swaps, homegrown food enthusiasts and huge volunteer groups (ShareCity100, 2017).  
+
+An example of this is FareShare, who serve over 12,000 meals a week from surplus foods for Aussies doing it tough. Starting out in 2000, pastry chef Guido Pozzebon began cooking 300 pies every weekend for The Salvation Army. A simple act of kindness led to others jumping on board, and the purchase of a refrigerated car. They joined forces with RACV and in 2002, managed to introduce a Good Samaritan Law which protected food donors allowing for many more businesses to donate. FareShare now has the ability to serve 5,000,000 meals a year. They rely heavily on volunteers and their two big kitchens in Melbourne and Brisbane. (FareShare, 2019)
+
+Growstuff is an example of a community of growers who have a website that teaches people how to grow certain varieties of food. It encourages learning and sharing knowledge about growing and swapping seeds. (GrowStuff, 2019) 
+
+RipeNearMe is a food sharing app that allows for the sale of fresh food at cheap prices. It is mostly home grown food, some of which is free, but most at a low cost. The website is still in it’s beta phase, but most functionality is still good. The app lets you see the location of the food and what type it is. This app would serve those who want fresh food locally. (RipeNearMe, 2019)
+
+The NSW government and EPA joined forces to initiate a program that sparks change in the homes and businesses with the slogan “Love food hate waste”. They offer some recommendations on how to reduce waste, such as doing a food review on things like how the food is stored, and if the menu promotes food waste. They also recommend donating food under the Civil Liability Amendment (Food Liability) Act 2002 or turning it into compost. (NSW Gov, 2018)
+
+
