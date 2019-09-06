@@ -94,3 +94,21 @@ My major is the user experience design, most of my work is design. Therefore, I 
 * The solution can be very useful to expose those who do not have any idea that food waste can be used for other things.
 * A good design solution can be achieved by constantly reevaluate the user requirements.
 
+### References
+
+1. Department of the Environment and Energy (2016). Australian National Waste Report 2016.
+
+1. Barclay, E. (2012). For Restaurants, Food Waste Is Seen As Low Priority. [online] Npr.org. Available at: https://www.npr.org/sections/thesalt/2012/11/27/165907972/for-restaurants-food-waste-is-seen-as-low-priority
+
+1. sharecity_38213|October 25, 2. (2019). SHARECITY100: Exploring Food Sharing in 100 Cities - Shareable. Retrieved 4 September 2019, from 
+
+1. https://www.shareable.net/sharecity100-exploring-food-sharing-in-100-cities/
+1. Smith, R. (2015). How Reducing Food Waste Could Ease Climate Change. [online] nationalgeographic.com. Available at: 
+1. https://www.nationalgeographic.com/news/2015/1/150122-food-waste-climate-change-hunger
+
+1. Gustavsson, J., Cederberg, C., Sonesson, U., Van Otterdijk, R. and Meybeck, A. (2011). Global food losses and food waste. Düsseldorf.
+
+1. About Us. (2019). Retrieved 3 September 2019, from https://www.fareshare.net.au/about-us/
+
+1. ("Growstuff - Growstuff", 2019)Growstuff - Growstuff. (2019). Retrieved 6 September 2019, from https://www.growstuff.org/
+1. RipeNear.Me. (2019). Retrieved 6 September 2019, from https://www.ripenear.me/
