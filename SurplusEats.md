@@ -31,4 +31,36 @@ RipeNearMe is a food sharing app that allows for the sale of fresh food at cheap
 
 The NSW government and EPA joined forces to initiate a program that sparks change in the homes and businesses with the slogan “Love food hate waste”. They offer some recommendations on how to reduce waste, such as doing a food review on things like how the food is stored, and if the menu promotes food waste. They also recommend donating food under the Civil Liability Amendment (Food Liability) Act 2002 or turning it into compost. (NSW Gov, 2018)
 
+### 7.0  Score Analysis
+
+**Strengths**
+
+* The problem space that the team are working on is a common problem and has a lot of research papers that has been done related to the issue which could be a benefit to the team as comparison and improvement could be made to the existing system or research.
+* The team consists of members from different background of studies hence a lot of ideas, opinions could be shared and used for the design opportunity of the project to provide a better solution.
+* The user groups are somewhat can be found around the university itself as there are a lot of places are producing food waste.
+
+**Challenges**
+
+* There are possibilities of miscommunication between team members when communicating through the social media platform (messenger, slack)
+* There are three domain research initially as all team members are from different groups and most of the members have limited knowledge on the current problem space.
+* It is still not clear even for the team whether or not the design opportunity would be the best solution for the problem domain.
+* Each member of the team is from different courses thus it is hard for the team to be able to meet in person and due to time constraints, there are a lot of goals seems to be impossible to achieve.
+* Most members of the team are not a native English speaker, hence it is quite challenging when it comes to the documentation part of the project.
+
+**Options**
+
+* There could be risks arise during the prototype development or the solution are not suitable for the user groups and might be quite hard for the team to change the end product.
+* As simple as it seems to find a food waste producer, it might still be risky as some of the company would not agree to share information on how they manage their food waste because it could be a confidential data for them.
+* The problem domain is somewhat a concern in society and quite important. If the end product is successful, it could be beneficial to a lot of people. 
+
+**Responses**
+
+* Even if the end product is a success, it could still be a challenge to the target users to implement new ways of utilising food waste.
+* The end product would not only be an advantage to the food provider and consumer, but it will also benefit the environment as less food waste means less greenhouse gas emission being released.
+
+**Effectiveness**
+
+* The team shall follow all plan of work effectively to ensure the deliverable of end product is within the time frame.
+* The solution can be very useful to expose those who do not have any idea that food waste can be used for other things.
+* A good design solution can be achieved by constantly reevaluate the user requirements.
 
